@@ -1,0 +1,12 @@
+Algorithm,Method,Inputs
+Cellpose,cyto,"Cytoplasm,Nuclear"
+Cellpose,cyto2,"Cytoplasm,Nuclear"
+Cellpose,nuclei,Nuclear
+Cellpose,ovcar8_segmentation,Nuclear
+Deepcell,mesmer,"Cytoplasm,Nuclear"
+Deepcell,cytoplasm_segmentation,Cytoplasm
+Deepcell,nuclear_segmentation,Nuclear
+Custom,nuclear-ring-expansion
+Cellpose,cyto3,"Cytoplasm,Nuclear"
+Cellpose,livecell_cp3,"Cytoplasm"
+Cellpose,tissuenet_cp3,"Cytoplasm"
